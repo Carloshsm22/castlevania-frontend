@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Castlevania Netflix - Bestiário</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body id="topo">
+    <header class="topo-site">
+        <div class="container header-conteudo">
+            <a href="index.html" class="marca">Castlevania<span>Netflix</span></a>
+            <nav aria-label="Menu Principal">
+                <ul class="menu-lista">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="personagens.html">Personagens</a></li>
+                    <li><a href="bestiario.html" aria-current="page">Bestiário</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                </ul>
+            </nav>
+            <button type="button" id="btn-tema" class="btn-acao" aria-pressed="false">Tema: Nocturne</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="bestiario" class="secao secao-alternada" aria-labelledby="titulo-bestiario">
+            <div class="container">
+                <div class="cabecalho-secao">
+                    <h1 id="titulo-bestiario">Bestiário</h1>
+                <label for="pesquisa-bestiario">Pesquisar Criatura</label>
+                <input type="search" id="pesquisa-bestiario" name="pesquisa-bestiario"
+                    placeholder="Digite o nome da criatura: Ex: Demônios da Noite, Ciclope, Gárgula...">
+                </div>
+
+            <div class="card-grid" id="bestiario-lista">
+                <article class="card" data-nome="slogra cavaleiro demonio lanca gaibon morte dracula">
+                    <img src="img/slogra.png" alt="Slogra, cavaleiro demoníaco armado com lança">
+                    <div class="card-corpo">
+                        <h3>Slogra</h3>
+                        <p>
+                            Cavaleiro demoníaco de aspecto esquelético e reptiliano armado com lança, que serve a
+                            Drácula e à Morte e costuma atuar em dupla com o demônio voador Gaibon.
+                        </p>
+                        <button type="button" class="btn-secundario btn-detalhes" aria-expanded="false">
+                            Detalhes
+                        </button>
+                        <p class="detalhes-extras" hidden>
+                            <strong>Extras:</strong> Conhecido pelo visual híbrido com traços de réptil e criatura
+                            alada, ataca com a lança e salta com agressividade em combate; apareceu em clássicos da
+                            franquia e também na série da Netflix.
+                        </p>
+                    </div>
+                </article>
+            </div>
+
+                <p id="mensagem-vazio-bestiario" class="aviso-vazio" hidden>
+                    Nenhuma criatura encontrada com esse termo.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape-site">
+        <div class="container rodape-conteudo">
+            <p>Projeto final — Introdução a Front-End (Castlevania Netflix).</p>
+            <p>Conteúdo fan-made para fins acadêmicos.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

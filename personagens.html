@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Castlevania Netflix - Personagens</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body id="topo">
+    <header class="topo-site">
+        <div class="container header-conteudo">
+            <a href="index.html" class="marca">Castlevania<span>Netflix</span></a>
+            <nav aria-label="Menu Principal">
+                <ul class="menu-lista">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="personagens.html" aria-current="page">Personagens</a></li>
+                    <li><a href="bestiario.html">Bestiário</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                </ul>
+            </nav>
+            <button type="button" id="btn-tema" class="btn-acao" aria-pressed="false">Tema: Nocturne</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="personagens" class="secao secao-alternada" aria-labelledby="titulo-personagens">
+            <div class="container">
+                <div class="cabecalho-secao">
+                    <h1 id="titulo-personagens">Personagens</h1>
+                    <label for="pesquisa-personagem">Pesquisar Personagem</label>
+                    <input type="search" id="pesquisa-personagem" name="pesquisa-personagem"
+                        placeholder="Digite o nome do personagem: Ex: Trevor Belmont, Sypha Belnades, Alucard...">
+                </div>
+
+                <div class="card-grid" id="lista-personagens">
+                    <article class="card" data-nome="vlad dracula tepes senhor das trevas">
+                        <img src="img/dracula.png" alt="Vlad Drácula Tepes">
+                        <div class="card-corpo">
+                            <h2>Vlad Drácula Tepes</h2>
+                            <p>
+                                Antigo senhor da guerra que abandonou o mundo até conhecer Lisa. Após a morte dela,
+                                declara guerra à humanidade.
+                            </p>
+                            <button type="button" class="btn-secundario btn-detalhes" aria-expanded="false">
+                                Detalhes
+                            </button>
+                            <p class="detalhes-extras" hidden>
+                                <strong>Extras:</strong> Vlad possui capa longa em tons escuros e vermelho vinho,
+                                cabelos longos, cavanhaque e domínio sobre magia sombria e teletransporte.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="card" data-nome="trevor belmont cacador de vampiros">
+                        <img src="img/trevor_perfil.png" alt="Trevor Belmont acompanhado de seu mata vampiros (o chicote)">
+                        <div class="card-corpo">
+                            <h2>Trevor Belmont</h2>
+                            <p>
+                                Último descendente de uma família de caçadores de monstros outrora temida e difamada
+                                pela Igreja na Valáquia.
+                            </p>
+                            <button type="button" class="btn-secundario btn-detalhes" aria-expanded="false">
+                                Detalhes
+                            </button>
+                            <p class="detalhes-extras" hidden>
+                                <strong>Extras:</strong> Apesar do sarcasmo e do gosto por bebida, demonstra forte
+                                senso de justiça, domínio de armas e estratégia em batalha.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="card" data-nome="sypha belnades oradora magia elemental">
+                        <img src="img/sypha_perfil.png" alt="Sypha Belnades especialista em magia elemental">
+                        <div class="card-corpo">
+                            <h2>Sypha Belnades</h2>
+                            <p>
+                                Neta do Ancião dos Oradores, domina magias elementais de fogo, gelo e raio com
+                                precisão impressionante.
+                            </p>
+                            <button type="button" class="btn-secundario btn-detalhes" aria-expanded="false">
+                                Detalhes
+                            </button>
+                            <p class="detalhes-extras" hidden>
+                                <strong>Extras:</strong> Corajosa e observadora, equilibra o grupo e ajuda a
+                                reconstruir a confiança entre humanos e os Oradores.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="card" data-nome="adrian alucard tepes dhampir">
+                        <img src="img/alucard_perfil.png" alt="Alucard (Drácula ao contrário)">
+                        <div class="card-corpo">
+                            <h2>Adrian Alucard Tepes</h2>
+                            <p>
+                                Filho dhampir de Drácula e Lisa, herdou poderes vampíricos e enfrenta o próprio pai
+                                para defender o legado da mãe.
+                            </p>
+                            <button type="button" class="btn-secundario btn-detalhes" aria-expanded="false">
+                                Detalhes
+                            </button>
+                            <p class="detalhes-extras" hidden>
+                                <strong>Extras:</strong> Carrega a dor da perda materna e a solidão de estar
+                                entre dois mundos durante e após o cerco ao castelo.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+
+                <p id="mensagem-vazio" class="aviso-vazio" hidden>
+                    Nenhum personagem encontrado com esse termo.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape-site">
+        <div class="container rodape-conteudo">
+            <p>Projeto final — Introdução a Front-End (Castlevania Netflix).</p>
+            <p>Conteúdo fan-made para fins acadêmicos.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

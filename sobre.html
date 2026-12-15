@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Castlevania Netflix - Sobre</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body id="topo">
+    <header class="topo-site">
+        <div class="container header-conteudo">
+            <a href="index.html" class="marca">Castlevania<span>Netflix</span></a>
+            <nav aria-label="Menu Principal">
+                <ul class="menu-lista">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="personagens.html">Personagens</a></li>
+                    <li><a href="bestiario.html">Bestiário</a></li>
+                    <li><a href="sobre.html" aria-current="page">Sobre</a></li>
+                </ul>
+            </nav>
+            <button type="button" id="btn-tema" class="btn-acao" aria-pressed="false">Tema: Nocturne</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="sobre" class="secao secao-alternada" aria-labelledby="titulo-sobre">
+            <div class="container">
+                <h1 id="titulo-sobre">Sobre</h1>
+                <p class="intro-form">
+                    O site foi criado para o projeto final de Introdução a Front-End, mas é um espaço
+                    feito de fã para quem também é fã — reunindo informações e discussões sobre o
+                    anime/série <em>Castlevania</em>. Quaisquer informações extras ou dicas podem ser
+                    enviadas pelo formulário abaixo. Obrigado!
+                </p>
+
+                <form id="form-contato" class="formulario" novalidate>
+                    <div class="campo-grupo">
+                        <label for="nome">Nome *</label>
+                        <input type="text" id="nome" name="nome" required placeholder="Seu nome">
+                        <span class="erro-campo" id="erro-nome" aria-live="polite"></span>
+                    </div>
+
+                    <div class="campo-grupo">
+                        <label for="email">E-mail *</label>
+                        <input type="email" id="email" name="email" required placeholder="voce@exemplo.com">
+                        <span class="erro-campo" id="erro-email" aria-live="polite"></span>
+                    </div>
+
+                    <div class="campo-grupo">
+                        <label for="topico">Assunto / Destaque da série</label>
+                        <select id="topico" name="topico">
+                            <option value="historia">História e Drácula</option>
+                            <option value="personagens">Personagens principais</option>
+                            <option value="bestiario">Bestiário</option>
+                            <option value="nocturne">Castlevania: Nocturne</option>
+                        </select>
+                    </div>
+
+                    <div class="campo-grupo">
+                        <label for="mensagem">Sugestão ou dica *</label>
+                        <textarea id="mensagem" name="mensagem" rows="5" required
+                            placeholder="Escreva sua dica, curiosidade ou sugestão..."></textarea>
+                        <span class="erro-campo" id="erro-mensagem" aria-live="polite"></span>
+                    </div>
+
+                    <button type="submit" class="btn-destaque">Enviar Sugestão</button>
+
+                    <div id="feedback-envio" class="feedback-sucesso" role="status" aria-live="polite" hidden></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape-site">
+        <div class="container rodape-conteudo">
+            <p>Projeto final — Introdução a Front-End (Castlevania Netflix).</p>
+            <p>Conteúdo fan-made para fins acadêmicos.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

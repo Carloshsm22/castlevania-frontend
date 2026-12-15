@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Castlevania Netflix - Crônicas de Valáquia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body id="topo">
+    <header class="topo-site">
+        <div class="container header-conteudo">
+            <a href="index.html" class="marca">Castlevania<span>Netflix</span></a>
+            <nav aria-label="Menu Principal">
+                <ul class="menu-lista">
+                    <li><a href="index.html" aria-current="page">Início</a></li>
+                    <li><a href="personagens.html">Personagens</a></li>
+                    <li><a href="bestiario.html">Bestiário</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                </ul>
+            </nav>
+            <button type="button" id="btn-tema" class="btn-acao" aria-pressed="false">Tema: Nocturne</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="banner">
+            <div class="container banner-conteudo">
+                <h1>Castlevania Netflix</h1>
+                <p>Crônicas de Valáquia</p>
+            </div>
+        </section>
+
+        <section id="historia-curta" class="historia">
+            <div class="container historia-conteudo">
+                <h2>História</h2>
+                <p>
+                    A série se passa na Transilvânia, em 1455, e segue Trevor Belmont, o último
+                    sobrevivente da família Belmont, enquanto ele luta para salvar a Europa Oriental da
+                    extinção às mãos de Vlad Dracula Tepes. A história é baseada na série de videogames
+                    Castlevania da Konami.
+                </p>
+            </div>
+        </section>
+
+        <section id="hero" aria-labelledby="titulo-hero">
+            <div class="container hero-grid">
+                <div class="hero-texto">
+                    <h2 id="titulo-hero">Castlevania: Sangue, Cinzas e a Queda de Valáquia</h2>
+                    <p>
+                        Um espaço dedicado à série animada de Castlevania da Netflix, explorando a tragédia
+                        de Vlad Drácula Tepes, a caçada de Trevor Belmont e os mistérios da noite.
+                    </p>
+                    <a href="#historia" class="btn-destaque">Explorar a História</a>
+                </div>
+
+                <aside class="painel-noticias" aria-label="Notícias e destaques">
+                    <h2>Destaques</h2>
+                    <ul class="episodios-lista">
+                        <li>
+                            <strong>Série Original:</strong> Quatro temporadas concluídas acompanhando Trevor
+                            Belmont, Sypha Belnades e Alucard.
+                        </li>
+                        <li>
+                            <strong>A chegada de <em>Castlevania: Nocturne</em> amplia a mitologia da franquia.</strong>
+                        </li>
+                        <li>
+                            <strong>Destaque Visual:</strong> Combinação de animação tradicional, ação coreografada
+                            e horror gótico.
+                        </li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <section id="historia" class="secao" aria-labelledby="titulo-historia">
+            <div class="container">
+                <h2 id="titulo-historia">História Completa</h2>
+                <p>
+                    Vlad Drácula Tepes era visto nos tempos antigos como o próprio terror, empalando e
+                    matando inúmeras pessoas ao longo dos anos. Com o tempo, porém, Vlad diminuiu suas
+                    atividades e trancou-se no castelo para sempre, passando a ser considerado apenas um
+                    mito pelas gerações futuras.
+                </p>
+                <p>
+                    Num final de tarde de 1455, Lisa foi até o castelo do vampiro com a esperança de
+                    obter conhecimento médico e ajudar o seu povo. O encontro surpreendeu completamente Vlad,
+                    que ficou abismado ao ver uma humana não temer sua presença; em pouco tempo, os dois se
+                    tornaram cônjuges.
+                </p>
+                <p>
+                    Nos anos de 1475, a esposa de Drácula foi condenada à fogueira por bruxaria. A perda
+                    despertou uma fúria que o levou a amaldiçoar toda a Valáquia, concedendo um prazo de
+                    um ano antes de destruir tudo. Após cumprir sua promessa e ordenar o avanço de suas
+                    criaturas, um trio formado por Trevor Belmont, Sypha Belnades e seu próprio filho,
+                    Adrian Alucard Tepes, ergueu-se contra o Senhor das Trevas.
+                </p>
+            </div>
+        </section>
+
+        <section id="personagens" class="secao secao-alternada" aria-labelledby="titulo-personagens">
+            <div class="container">
+                <div class="cabecalho-secao">
+                    <h2 id="titulo-personagens">Personagens</h2>
+                    <label for="pesquisa-personagem">Pesquisar Personagem</label>
+                    <input type="search" id="pesquisa-personagem" name="pesquisa-personagem"
+                        placeholder="Digite o nome do personagem: Ex: Trevor Belmont, Sypha Belnades, Alucard...">
+                </div>
+
+                <div class="card-grid" id="lista-personagens">
+                    <article class="card" data-nome="vlad dracula tepes senhor das trevas">
+                        <img src="img/dracula.png" alt="Vlad Drácula Tepes">
+                        <div class="card-corpo">
+                            <h3>Vlad Drácula Tepes</h3>
+                            <p>
+                                Antigo senhor da guerra que abandonou o mundo até conhecer Lisa. Após a morte dela,
+                                declara guerra à humanidade.
+                            </p>
+                            <button type="button" class="btn-secundario btn-detalhes" aria-expanded="false">
+                                Detalhes
+                            </button>
+                            <p class="detalhes-extras" hidden>
+                                <strong>Extras:</strong> Vlad possui capa longa em tons escuros e vermelho vinho,
+                                cabelos longos, cavanhaque e domínio sobre magia sombria e teletransporte.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="card" data-nome="trevor belmont cacador de vampiros">
+                        <img src="img/trevor_perfil.png" alt="Trevor Belmont acompanhado de seu mata vampiros (o chicote)">
+                        <div class="card-corpo">
+                            <h3>Trevor Belmont</h3>
+                            <p>
+                                Último descendente de uma família de caçadores de monstros outrora temida e difamada
+                                pela Igreja na Valáquia.
+                            </p>
+                            <button type="button" class="btn-secundario btn-detalhes" aria-expanded="false">
+                                Detalhes
+                            </button>
+                            <p class="detalhes-extras" hidden>
+                                <strong>Extras:</strong> Apesar do sarcasmo e do gosto por bebida, demonstra forte
+                                senso de justiça, domínio de armas e estratégia em batalha.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="card" data-nome="sypha belnades oradora magia elemental">
+                        <img src="img/sypha_perfil.png" alt="Sypha Belnades especialista em magia elemental">
+                        <div class="card-corpo">
+                            <h3>Sypha Belnades</h3>
+                            <p>
+                                Neta do Ancião dos Oradores, domina magias elementais de fogo, gelo e raio com
+                                precisão impressionante.
+                            </p>
+                            <button type="button" class="btn-secundario btn-detalhes" aria-expanded="false">
+                                Detalhes
+                            </button>
+                            <p class="detalhes-extras" hidden>
+                                <strong>Extras:</strong> Corajosa e observadora, equilibra o grupo e ajuda a
+                                reconstruir a confiança entre humanos e os Oradores.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="card" data-nome="adrian alucard tepes dhampir">
+                        <img src="img/alucard_perfil.png" alt="Alucard (Drácula ao contrário)">
+                        <div class="card-corpo">
+                            <h3>Adrian Alucard Tepes</h3>
+                            <p>
+                                Filho dhampir de Drácula e Lisa, herdou poderes vampíricos e enfrenta o próprio pai
+                                para defender o legado da mãe.
+                            </p>
+                            <button type="button" class="btn-secundario btn-detalhes" aria-expanded="false">
+                                Detalhes
+                            </button>
+                            <p class="detalhes-extras" hidden>
+                                <strong>Extras:</strong> Carrega a dor da perda materna e a solidão de estar
+                                entre dois mundos durante e após o cerco ao castelo.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+
+                <p id="mensagem-vazio" class="aviso-vazio" hidden>
+                    Nenhum personagem encontrado com esse termo.
+                </p>
+            </div>
+        </section>
+
+        <section id="cronicas" class="secao" aria-labelledby="titulo-cronicas">
+            <div class="container">
+                <h2 id="titulo-cronicas">Crônicas: Bestiário, Locais e Interações</h2>
+                <div class="grid-cronicas">
+                    <article class="painel-cronica">
+                        <h3>Bestiário & Criaturas Noturnas</h3>
+                        <p>
+                            Forjados por mestres como Hector e Isaac, os demônios da noite invadem cidades
+                            valáquias, unindo ferocidade bestial e obediência cega ao comando de Drácula.
+                        </p>
+                    </article>
+
+                    <article class="painel-cronica">
+                        <h3>Locais Marcantes</h3>
+                        <p>
+                            Do Castelo de Drácula — que se move e muda de forma — às ruas devastadas de
+                            Targoviste e Gresit, cada cenário reforça o clima de decadência e resistência.
+                        </p>
+                    </article>
+
+                    <article class="painel-cronica">
+                        <h3>Relações e Interações</h3>
+                        <p>
+                            A aliança improvável entre Trevor, Sypha e Alucard nasce do choque de personalidades
+                            e amadurece diante de perdas, traições e escolhas difíceis.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="secao secao-alternada" aria-labelledby="titulo-sobre">
+            <div class="container">
+                <h2 id="titulo-sobre">Sobre</h2>
+                <p class="intro-form">
+                    O site foi criado para o projeto final de Introdução a Front-End, mas é um espaço
+                    feito de fã para quem também é fã — reunindo informações e discussões sobre o
+                    anime/série <em>Castlevania</em>. Quaisquer informações extras ou dicas podem ser
+                    enviadas pelo formulário abaixo. Obrigado!
+                </p>
+
+                <form id="form-contato" class="formulario" novalidate>
+                    <div class="campo-grupo">
+                        <label for="nome">Nome *</label>
+                        <input type="text" id="nome" name="nome" required placeholder="Seu nome">
+                        <span class="erro-campo" id="erro-nome" aria-live="polite"></span>
+                    </div>
+
+                    <div class="campo-grupo">
+                        <label for="email">E-mail *</label>
+                        <input type="email" id="email" name="email" required placeholder="voce@exemplo.com">
+                        <span class="erro-campo" id="erro-email" aria-live="polite"></span>
+                    </div>
+
+                    <div class="campo-grupo">
+                        <label for="topico">Assunto / Destaque da série</label>
+                        <select id="topico" name="topico">
+                            <option value="historia">História e Drácula</option>
+                            <option value="personagens">Personagens principais</option>
+                            <option value="bestiario-locais">Bestiário e locais</option>
+                            <option value="nocturne">Castlevania: Nocturne</option>
+                        </select>
+                    </div>
+
+                    <div class="campo-grupo">
+                        <label for="mensagem">Sugestão ou dica *</label>
+                        <textarea id="mensagem" name="mensagem" rows="5" required
+                            placeholder="Escreva sua dica, curiosidade ou sugestão..."></textarea>
+                        <span class="erro-campo" id="erro-mensagem" aria-live="polite"></span>
+                    </div>
+
+                    <button type="submit" class="btn-destaque">Enviar Sugestão</button>
+
+                    <div id="feedback-envio" class="feedback-sucesso" role="status" aria-live="polite" hidden></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape-site">
+        <div class="container rodape-conteudo">
+            <p>Projeto final — Introdução a Front-End (Castlevania Netflix).</p>
+            <p>Conteúdo fan-made para fins acadêmicos.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
