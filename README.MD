@@ -28,4 +28,4 @@ Descompacte o .zip e abra o arquivo index.html no navegador.
 - Apoio usado: Documentação de referência HTML/CSS/JS e apoio de IA(exclusivamente Gemini) para estruturação, revisão de código e ajustes de layout
 
 ## Links (opcional)
-- Repositório no GitHub: 
+- Repositório no GitHub: [https://github.com/Carloshsm22/castlevania-frontend]
